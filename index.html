@@ -11,10 +11,12 @@
     <!-- html2canvas for downloading the chart as an image -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-    <link rel="preload" as="image" href="novalac_slide1_img1.png">
-    <link rel="preload" as="image" href="novalac_slide2_img1.png">
-    <link rel="preload" as="image" href="novalac_slide3_img1.png">
-    <link rel="preload" as="image" href="novalac_slide4_img1.png">
+    <link rel="preload" as="image" href="similac_slide1_img1.png">
+    <link rel="preload" as="image" href="similac_slide2_img1.png">
+    <link rel="preload" as="image" href="similac_slide3_img1.png">
+    <link rel="preload" as="image" href="similac_slide4_img1.png">
+    <link rel="preload" as="image" href="similac_slide5_img1.png">
+    <link rel="preload" as="image" href="similac_slide6_img1.png">
     <style>
         :root {
             --primary-green: #00843D;
@@ -1437,38 +1439,56 @@
             </div>
         </section>
 
-        <section id="novalac-slide-1" class="slide bg-white">
+        <section id="similac-slide-1" class="slide bg-white">
             <div class="pptx-card max-w-5xl space-y-8 text-center">
-                <h2 class="text-3xl md:text-4xl font-bold text-[var(--primary-green)]">Performance Overview YTD AUG 2025</h2>
+                <h2 class="text-3xl md:text-4xl font-bold text-[var(--primary-green)]">Similac Sales YTM AUG - Overview</h2>
                 <div class="rounded-3xl overflow-hidden shadow-xl border border-gray-200">
-                    <img src="novalac_slide2_img1.png" alt="Novalac comprehensive product range and specifications" class="pptx-primary">
+                    <img src="similac_slide1_img1.png" alt="Similac sales year-to-month August overview" class="pptx-primary">
                 </div>
             </div>
         </section>
 
-        <section id="novalac-slide-2" class="slide bg-white">
+        <section id="similac-slide-2" class="slide bg-white">
             <div class="pptx-card max-w-5xl space-y-8 text-center">
-                <h2 class="text-3xl md:text-4xl font-bold text-[var(--primary-green)]">Performance Overview YTD AUG 2025</h2>
+                <h2 class="text-3xl md:text-4xl font-bold text-[var(--primary-green)]">Top Performers SKUs</h2>
                 <div class="rounded-3xl overflow-hidden shadow-xl border border-gray-200">
-                    <img src="novalac_slide3_img1.png" alt="Novalac innovation highlights and quality standards" class="pptx-primary">
+                    <img src="similac_slide2_img1.png" alt="Similac detailed sales performance metrics" class="pptx-primary">
                 </div>
             </div>
         </section>
 
-        <section id="novalac-slide-3" class="slide bg-white">
+        <section id="similac-slide-3" class="slide bg-white">
             <div class="pptx-card max-w-5xl space-y-8 text-center">
-                <h2 class="text-3xl md:text-4xl font-bold text-[var(--primary-green)]">Top Performers SKUs YTD AUG 2025</h2>
+                <h2 class="text-3xl md:text-4xl font-bold text-[var(--primary-green)]">Similac Yearly Performance Summary</h2>
                 <div class="rounded-3xl overflow-hidden shadow-xl border border-gray-200">
-                    <img src="novalac_slide4_img1.png" alt="Novalac partnership opportunities and benefits" class="pptx-primary">
+                    <img src="similac_slide3_img1.png" alt="Similac yearly performance summary and trends" class="pptx-primary">
                 </div>
             </div>
         </section>
 
-        <section id="novalac-slide-4" class="slide bg-white">
+        <section id="similac-slide-4" class="slide bg-white">
             <div class="pptx-card max-w-5xl space-y-8 text-center">
-                <h2 class="text-3xl md:text-4xl font-bold text-[var(--primary-green)]">Estimated Performance 2025</h2>
+                <h2 class="text-3xl md:text-4xl font-bold text-[var(--primary-green)]">Pediasure Performance Overview</h2>
                 <div class="rounded-3xl overflow-hidden shadow-xl border border-gray-200">
-                    <img src="novalac_slide1_img1.png" alt="Novalac brand overview and product portfolio" class="pptx-primary">
+                    <img src="similac_slide4_img1.png" alt="Similac YTM comparison 2023, 2024, and 2025" class="pptx-primary">
+                </div>
+            </div>
+        </section>
+
+        <section id="similac-slide-5" class="slide bg-white">
+            <div class="pptx-card max-w-5xl space-y-8 text-center">
+                <h2 class="text-3xl md:text-4xl font-bold text-[var(--primary-green)]">Top Performers SKUs</h2>
+                <div class="rounded-3xl overflow-hidden shadow-xl border border-gray-200">
+                    <img src="similac_slide5_img1.png" alt="Similac additional sales analysis and insights" class="pptx-primary">
+                </div>
+            </div>
+        </section>
+
+        <section id="similac-slide-6" class="slide bg-white">
+            <div class="pptx-card max-w-5xl space-y-8 text-center">
+                <h2 class="text-3xl md:text-4xl font-bold text-[var(--primary-green)]">Pediasure Yearly Performance Summary</h2>
+                <div class="rounded-3xl overflow-hidden shadow-xl border border-gray-200">
+                    <img src="similac_slide6_img1.png" alt="Similac comprehensive performance overview" class="pptx-primary">
                 </div>
             </div>
         </section>
@@ -1503,7 +1523,7 @@
                 img.addEventListener('error', showFallback);
             };
 
-            ['#novalac-slide-1 img', '#novalac-slide-2 img', '#novalac-slide-3 img', '#novalac-slide-4 img'].forEach(selector => {
+            ['#similac-slide-1 img', '#similac-slide-2 img', '#similac-slide-3 img', '#similac-slide-4 img', '#similac-slide-5 img', '#similac-slide-6 img'].forEach(selector => {
                 ensureImageVisible(document.querySelector(selector));
             });
 
